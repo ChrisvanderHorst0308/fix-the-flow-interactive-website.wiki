@@ -1,1 +1,1 @@
-Welcome to the fix-the-flow-interactive-website wiki!
+Bij deze opdracht heb ik slide container gemaakt om content in te displayen. Met twee bij behorende knoppen kan je door de content heen navigeren.
