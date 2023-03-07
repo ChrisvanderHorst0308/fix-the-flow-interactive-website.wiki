@@ -1,0 +1,2 @@
+Het doel van de opdracht was duidelijk. Ik moest een interactie coderen aan de hand van een userstorie van de opdracht gever. Bij dit project had ik de user story: "Als student wil ik een mini-cursus kunnen volgen over Visual Thinking-principes zodat ik kan begrijpen wat Visual Thinking inhoud". Hierbij had ik al een mooi opzetje van de vorige opdrachten. Echter was het nu aan mij om dit te animeren. 
+
